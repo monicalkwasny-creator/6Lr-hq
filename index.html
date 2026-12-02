@@ -603,18 +603,26 @@
     { date: "2026-11-19", subject: "Biology", text: "Comp Check (Digestive System)", type: "quiz" },
     { date: "2026-11-20", subject: "History", text: "Bring Pre-Comp Study Guide (board said tomorrow and going forward)", type: "homework" },
     { date: "2026-11-23", subject: "English", text: "Literary Language (the 11/19 board just gives the date and topic name, not whether it's a lesson or a quiz)", type: "schedule" },
-    { date: "2026-11-23", subject: "All Classes", text: "No homework board posted for 11/23-11/24 (per the homework helper's note, not a scanned board)", type: "schedule" }
+    { date: "2026-11-23", subject: "All Classes", text: "No homework board posted for 11/23-11/24 (per the homework helper's note, not a scanned board)", type: "schedule" },
+    { date: "2026-12-02", subject: "Biology", text: "Comp Check (Digestive System)", type: "quiz" },
+    { date: "2026-12-04", subject: "Math", text: "Test (Topics 1-7)", type: "test" }
   ];
 
   // Single source of truth for a sync: the date and that day's board live in one
   // object on purpose, so refreshing the board content can't drift from the
   // "Last board synced" label the way BOARD_DATE/RECENT_BOARD once did as separate consts.
-  const LAST_CHECKED = "2026-12-01T16:11:52-07:00";
+  const LAST_CHECKED = "2026-12-01T17:12:12-07:00";
 
   const LATEST_SYNC = {
-    date: "2026-11-23",
-    note: "No homework board today: the homework helper posted a note (not a scanned board) saying there's no 6LR homework board for Monday 11/23 or Tuesday 11/24.",
-    board: []
+    date: "2026-12-01",
+    board: [
+      { subject: "Writing", agenda: "Writing prompt practice.", homework: "Complete the response. (Attached Timed Writing Practice sheet: a 2 to 3 paragraph prompt about starting a charity or nonprofit.)" },
+      { subject: "English", agenda: "Reading comprehension.", homework: "Working Dogs packet." },
+      { subject: "Chemistry", agenda: "Practice precomp.", homework: "None. Announcement: Precomp Dec 15-16 (already on the calendar)." },
+      { subject: "History", agenda: "Kahoot.", homework: "Not filled in on today's scan." },
+      { subject: "Math", agenda: "Analyzing linear equations (y = mx + b).", homework: "Additional practice, pages 7-8 (matches the attached linear equations worksheet). Announcement: test Dec 4 on topics 1-7 (added to the calendar)." },
+      { subject: "Biology", agenda: "Digestive system.", homework: "Study. (There's an attached Digestive System reading guide.) Announcement: comp check tomorrow, Wednesday 12/2 (added to the calendar)." }
+    ]
   };
 
   function parseLocalDate(iso) {
