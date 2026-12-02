@@ -605,23 +605,24 @@
     { date: "2026-11-23", subject: "English", text: "Literary Language (the 11/19 board just gives the date and topic name, not whether it's a lesson or a quiz)", type: "schedule" },
     { date: "2026-11-23", subject: "All Classes", text: "No homework board posted for 11/23-11/24 (per the homework helper's note, not a scanned board)", type: "schedule" },
     { date: "2026-12-02", subject: "Biology", text: "Comp Check (Digestive System)", type: "quiz" },
-    { date: "2026-12-04", subject: "Math", text: "Test (Topics 1-7)", type: "test" }
+    { date: "2026-12-04", subject: "Math", text: "Test (Topics 1-7)", type: "test" },
+    { date: "2026-12-04", subject: "Chemistry", text: "P.C. review due (abbreviation on the scan, likely \"Precomp review\")", type: "homework" }
   ];
 
   // Single source of truth for a sync: the date and that day's board live in one
   // object on purpose, so refreshing the board content can't drift from the
   // "Last board synced" label the way BOARD_DATE/RECENT_BOARD once did as separate consts.
-  const LAST_CHECKED = "2026-12-02T16:12:46-07:00";
+  const LAST_CHECKED = "2026-12-02T16:36:00-07:00";
 
   const LATEST_SYNC = {
-    date: "2026-12-01",
+    date: "2026-12-02",
     board: [
-      { subject: "Writing", agenda: "Writing prompt practice.", homework: "Complete the response. (Attached Timed Writing Practice sheet: a 2 to 3 paragraph prompt about starting a charity or nonprofit.)" },
-      { subject: "English", agenda: "Reading comprehension.", homework: "Working Dogs packet." },
-      { subject: "Chemistry", agenda: "Practice precomp.", homework: "None. Announcement: Precomp Dec 15-16 (already on the calendar)." },
-      { subject: "History", agenda: "Kahoot.", homework: "Not filled in on today's scan." },
-      { subject: "Math", agenda: "Analyzing linear equations (y = mx + b).", homework: "Additional practice, pages 7-8 (matches the attached linear equations worksheet). Announcement: test Dec 4 on topics 1-7 (added to the calendar)." },
-      { subject: "Biology", agenda: "Digestive system.", homework: "Study. (There's an attached Digestive System reading guide.) Announcement: comp check tomorrow, Wednesday 12/2 (added to the calendar)." }
+      { subject: "Writing", agenda: "Timed writing practice.", homework: "Complete the timed writing practice. (Attached sheet's prompt: a 2 to 3 paragraph story about a backpack that turns into a magical portal.) Announcement: Precomps Dec 15-16 (already on the calendar)." },
+      { subject: "English", agenda: "Short texts, reading comprehension.", homework: "Work on the precomp study guide. Announcement: Precomp Dec 15 (already on the calendar)." },
+      { subject: "Chemistry", agenda: "Review (scan says \"P.P.C.\", not fully legible, likely practice precomp related).", homework: "\"P.C. review\" due Friday 12/4 (abbreviation unclear, likely a precomp review). Announcement: Precomps Dec 15-16 (already on the calendar)." },
+      { subject: "History", agenda: "Kahoot.", homework: "None." },
+      { subject: "Math", agenda: "Unit review (a word on the scan was illegible here).", homework: "Unit 7 review. Announcement: test Friday 12/4 on topics 1-7 (already on the calendar)." },
+      { subject: "Biology", agenda: "Cells, tissue, and body organization.", homework: "Nothing filled in on today's scan." }
     ]
   };
 
