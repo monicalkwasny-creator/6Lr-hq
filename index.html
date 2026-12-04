@@ -612,16 +612,17 @@
   // Single source of truth for a sync: the date and that day's board live in one
   // object on purpose, so refreshing the board content can't drift from the
   // "Last board synced" label the way BOARD_DATE/RECENT_BOARD once did as separate consts.
-  const LAST_CHECKED = "2026-12-04T16:08:28-07:00";
+  const LAST_CHECKED = "2026-12-04T16:35:00-07:00";
 
   const LATEST_SYNC = {
-    date: "2026-12-03",
+    date: "2026-12-04",
     board: [
-      { subject: "Writing", agenda: "Timed writing practice.", homework: "Complete the study guide." },
-      { subject: "English", agenda: "Reading comprehension.", homework: "Complete the study guide." },
-      { subject: "Chemistry", agenda: "Couldn't make this one out on the scan, too smudged to guess at.", homework: "A review (exact name hard to read) due Friday 12/4." },
-      { subject: "History", agenda: "Kahoot game.", homework: "None. Announcement: Precomps Dec 15-16 (already on the calendar)." },
-      { subject: "Math", agenda: "Practice test (open note).", homework: "Practice questions. Announcement: test tomorrow, topics 1-7 (already on the calendar)." }
+      { subject: "PE", agenda: "A classroom day instead of regular PE (the board didn't say why).", homework: "None." },
+      { subject: "English", agenda: "Short texts reading comprehension.", homework: "Complete the study guide." },
+      { subject: "Chemistry", agenda: "Blooket game.", homework: "None." },
+      { subject: "History", agenda: "Study guide.", homework: "None." },
+      { subject: "Math", agenda: "Test, Topics 1-7 (already on the calendar). Announcement: Precomps coming up (already on the calendar).", homework: "Study (that's as much as the scan shows)." },
+      { subject: "Biology", agenda: "Cells, tissues, and body organization.", homework: "None." }
     ]
   };
 
