@@ -612,17 +612,19 @@
   // Single source of truth for a sync: the date and that day's board live in one
   // object on purpose, so refreshing the board content can't drift from the
   // "Last board synced" label the way BOARD_DATE/RECENT_BOARD once did as separate consts.
-  const LAST_CHECKED = "2026-12-07T16:10:59-07:00";
+  const LAST_CHECKED = "2026-12-07T16:30:00-07:00";
 
   const LATEST_SYNC = {
-    date: "2026-12-04",
+    date: "2026-12-07",
+    note: "Reminder on the board: Christmas is coming! Also attached today: Pre-Comp practice materials for English, Math, and Biology, all pointing to the Dec 15-16 Precomps already on the calendar.",
     board: [
-      { subject: "PE", agenda: "A classroom day instead of regular PE (the board didn't say why).", homework: "None." },
-      { subject: "English", agenda: "Short texts reading comprehension.", homework: "Complete the study guide." },
-      { subject: "Chemistry", agenda: "Blooket game.", homework: "None." },
-      { subject: "History", agenda: "Study guide.", homework: "None." },
-      { subject: "Math", agenda: "Test, Topics 1-7 (already on the calendar). Announcement: Precomps coming up (already on the calendar).", homework: "Study (that's as much as the scan shows)." },
-      { subject: "Biology", agenda: "Cells, tissues, and body organization.", homework: "None." }
+      { subject: "PE", agenda: "Basketball.", homework: "None listed." },
+      { subject: "Electives", agenda: "Hard to make out on today's scan, looked like just a stray mark.", homework: "Also unclear on the scan." },
+      { subject: "English", agenda: "Pre-Comp review.", homework: "Review your practice exam answers, and review the study guide." },
+      { subject: "History", agenda: "Nothing else filled in on today's scan beyond the subject line.", homework: "None listed." },
+      { subject: "History (listed a second time on today's scan)", agenda: "Same as above, nothing else filled in. Not sure if that's a repeat or two separate notes.", homework: "None listed." },
+      { subject: "Pre-Algebra", agenda: "Nothing filled in on today's scan beyond the subject line.", homework: "None listed." },
+      { subject: "Biology", agenda: "Nothing else filled in on today's scan beyond the subject line.", homework: "None listed." }
     ]
   };
 
